@@ -1,0 +1,26 @@
+{
+  "channel_id": "onlypunks.fm",
+  "channel_name": "OnlyPunks FM",
+  "timezone": "Europe/Paris",
+  "language": "en",
+  "logo": "https://onlypunks.fm/logo.png",
+  "programs": [
+    {
+      "id": "prog-1",
+      "title": "Morning Drive",
+      "description": "Wake up with the best punk tracks.",
+      "start": "2026-06-01T08:00:00+02:00",
+      "end": "2026-06-01T10:00:00+02:00",
+      "categories": ["music", "drive"],
+      "image": "https://onlypunks.fm/images/morning.jpg"
+    },
+    {
+      "id": "prog-2",
+      "title": "Local Scene",
+      "description": "Interviews and local music.",
+      "start": "2026-06-01T10:00:00+02:00",
+      "end": "2026-06-01T12:00:00+02:00",
+      "categories": ["talk", "local"]
+    }
+  ]
+}

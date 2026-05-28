@@ -1,0 +1,904 @@
+{
+  "version": "2.0",
+  "station": "Contrabanda FM",
+  "station_id": 1,
+  "schedule_type": "weekly",
+  "timezone": "Europe/Madrid",
+  "last_updated": "2026-05-25",
+  "source": "https://www.contrabanda.org/programacio/",
+  "contact": "contrabanda@contrabanda.org",
+  "notes": "Some shows marked *Quincenal (biweekly).",
+  "metadata": {
+    "categories": {
+      "musica": "Música",
+      "contrabanda": "Contrabanda",
+      "podcast": "Podcast",
+      "directe": "Directe"
+    },
+    "default_filler": {
+      "title": "Música",
+      "category": "musica"
+    }
+  },
+  "shows": {
+    "nikosia": {
+      "title": "Nikosia",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/nikosia/"
+    },
+    "musica": {
+      "title": "Música",
+      "category": "musica",
+      "url": ""
+    },
+    "flamenco-d-aqu-i-d-all": {
+      "title": "Flamenco d’aquí i d’allà",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/flamenco-daqui-i-dalla/"
+    },
+    "el-canto-de-la-tripulaci-n": {
+      "title": "El Canto de la Tripulación",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/el-canto-de-la-tripulacion/"
+    },
+    "de-ra-z": {
+      "title": "De Raíz",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/de-raiz/"
+    },
+    "zibaldone": {
+      "title": "Zibaldone",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/zibaldone/"
+    },
+    "mar-de-fueguitos": {
+      "title": "Mar de fueguitos",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/mar-de-fueguitos/"
+    },
+    "deskarrilats": {
+      "title": "Deskarrilats",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/4564/"
+    },
+    "niemandsland": {
+      "title": "Niemandsland",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/niemandsland/"
+    },
+    "especiales-contrabanda-fm": {
+      "title": "Especiales Contrabanda FM",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/especials-contrabanda-fm/"
+    },
+    "radio-rosko": {
+      "title": "Radio Rosko",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/radiorosko/"
+    },
+    "miau": {
+      "title": "MIAU!",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/miau/"
+    },
+    "el-acratador": {
+      "title": "El Acratador",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/el-acratador/"
+    },
+    "shit": {
+      "title": "SHIT",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/shit/"
+    },
+"skarlata-ojara": {
+       "title": "Skarlata Ojara*",
+       "category": "contrabanda",
+       "url": "https://www.contrabanda.org/programa/skarlataojara/",
+       "recurrence_note": "Quincenal (biweekly)"
+     },
+    "les-vallkyries": {
+      "title": "Les Vallkyries",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/les-vallkyries/"
+    },
+    "sin-audiencia": {
+      "title": "Sin Audiencia",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/sinaudiencia/"
+    },
+    "sobrevivir-al-descalabro": {
+      "title": "Sobrevivir al Descalabro",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/sobrevivir-al-descalabro/"
+    },
+    "la-disidencia": {
+      "title": "La Disidencia",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/la-disidencia/"
+    },
+    "mika-y-su-kilombo": {
+      "title": "Mika y su kilombo",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/mika-y-su-kilombo/"
+    },
+    "radio-condenado": {
+      "title": "Radio Condenado",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/radio-condenado/"
+    },
+    "skandalo-en-las-ondas": {
+      "title": "Skandalo en las Ondas",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/skandalo-en-las-ondas/"
+    },
+    "humanoides-asociados": {
+      "title": "Humanoides Asociados",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/humanoides-asociados/"
+    },
+    "distrito-apache": {
+      "title": "Distrito Apache",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/distritoapache/"
+    },
+    "esc-ter-ib-rico": {
+      "title": "Escúter Ibérico",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/escuter-iberico/"
+    },
+    "colaboraci-n-ciudadana": {
+      "title": "Colaboración Ciudadana",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/colaboracionciudadana/"
+    },
+    "lenguaje-abierto": {
+      "title": "Lenguaje Abierto",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/lenguaje-abierto/"
+    },
+    "la-linterna-de-di-genes": {
+      "title": "La Linterna de Diógenes",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/lalinternadediogenes/"
+    },
+    "ovejas-negrax": {
+      "title": "Ovejas Negrax",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/ovejas-negrax/"
+    },
+    "tofuria": {
+      "title": "Tofuria",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/tofuria/"
+    },
+    "entre-bestias": {
+      "title": "Entre Bestias",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/entre-bestias/"
+    },
+    "maximum-clatellot": {
+      "title": "Maximum Clatellot",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/maximumclatellot/"
+    },
+    "el-p-jaro-observador": {
+      "title": "El Pájaro Observador",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/el-pajaro-observador/"
+    },
+    "sons-da-lusofonia": {
+      "title": "Sons da Lusofonia",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/sons-da-lusofonia/"
+    },
+    "frecuencia-autista": {
+      "title": "Frecuencia autista",
+      "category": "directe",
+      "url": "https://www.contrabanda.org/programa/frecuencia-autista/"
+    },
+    "el-aleteo-des-equilibrado": {
+      "title": "El Aleteo Des-Equilibrado",
+      "category": "contrabanda",
+      "url": "https://www.contrabanda.org/programa/elaleteodesequilibrado/"
+    },
+    "hardcore-radikal": {
+      "title": "Hardcore Radikal",
+      "category": "podcast",
+      "url": "https://www.contrabanda.org/programa/hardcore-radikal/"
+    }
+  },
+  "days": [
+    {
+      "day": "monday",
+      "label": "lunes",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "02:00",
+          "show_id": "nikosia",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "02:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "02:30",
+          "end": "03:30",
+          "show_id": "flamenco-d-aqu-i-d-all",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "04:00",
+          "end": "05:00",
+          "show_id": "el-canto-de-la-tripulaci-n",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "05:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "05:30",
+          "end": "07:30",
+          "show_id": "de-ra-z",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "08:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "08:00",
+          "end": "09:00",
+          "show_id": "zibaldone",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "show_id": "mar-de-fueguitos",
+          "live": false
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:30",
+          "show_id": "deskarrilats",
+          "live": false
+        },
+        {
+          "start": "12:30",
+          "end": "13:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "13:00",
+          "end": "15:00",
+          "show_id": "niemandsland",
+          "live": true
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "15:30",
+          "end": "17:30",
+          "show_id": "especiales-contrabanda-fm",
+          "live": false
+        },
+        {
+          "start": "17:30",
+          "end": "18:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:30",
+          "show_id": "radio-rosko",
+          "live": true
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "show_id": "miau",
+          "live": true
+        },
+        {
+          "start": "20:30",
+          "end": "21:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "el-acratador",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "22:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "22:30",
+          "end": "23:30",
+          "show_id": "shit",
+          "live": false
+        },
+{
+           "start": "23:30",
+           "end": "00:00",
+           "show_id": "musica",
+           "live": false,
+           "crosses_midnight": true
+         }
+       ]
+     },
+     {
+       "day": "tuesday",
+      "label": "martes",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "01:00",
+          "show_id": "skarlata-ojara",
+          "live": false
+        },
+        {
+          "start": "01:00",
+          "end": "01:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "01:30",
+          "end": "03:30",
+          "show_id": "les-vallkyries",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "04:00",
+          "end": "06:30",
+          "show_id": "sin-audiencia",
+          "live": false
+        },
+        {
+          "start": "06:30",
+          "end": "07:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "07:00",
+          "end": "09:00",
+          "show_id": "sobrevivir-al-descalabro",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "show_id": "flamenco-d-aqu-i-d-all",
+          "live": false
+        },
+        {
+          "start": "10:30",
+          "end": "11:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "11:30",
+          "end": "13:00",
+          "show_id": "la-disidencia",
+          "live": false
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:30",
+          "show_id": "mika-y-su-kilombo",
+          "live": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:30",
+          "show_id": "radio-condenado",
+          "live": false
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "skandalo-en-las-ondas",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "18:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "18:30",
+          "end": "20:00",
+          "show_id": "humanoides-asociados",
+          "live": true
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:30",
+          "show_id": "distrito-apache",
+          "live": true
+        },
+        {
+          "start": "22:30",
+          "end": "23:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "esc-ter-ib-rico",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "wednesday",
+      "label": "miércoles",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "01:30",
+          "end": "02:30",
+          "show_id": "colaboraci-n-ciudadana",
+          "live": false
+        },
+        {
+          "start": "02:30",
+          "end": "03:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "03:00",
+          "end": "04:30",
+          "show_id": "lenguaje-abierto",
+          "live": false
+        },
+        {
+          "start": "04:30",
+          "end": "05:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "06:00",
+          "show_id": "zibaldone",
+          "live": false
+        },
+        {
+          "start": "06:00",
+          "end": "07:30",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "show_id": "la-linterna-de-di-genes",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "12:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "show_id": "ovejas-negrax",
+          "live": false
+        },
+        {
+          "start": "13:30",
+          "end": "15:00",
+          "show_id": "tofuria",
+          "live": false
+        },
+        {
+          "start": "16:00",
+          "end": "18:00",
+          "show_id": "nikosia",
+          "live": true
+        },
+        {
+          "start": "18:30",
+          "end": "20:00",
+          "show_id": "deskarrilats",
+          "live": true
+        },
+        {
+          "start": "20:00",
+          "end": "22:30",
+          "show_id": "sin-audiencia",
+          "live": true
+        }
+      ]
+    },
+    {
+      "day": "thursday",
+      "label": "jueves",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "humanoides-asociados",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "mar-de-fueguitos",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:30",
+          "show_id": "mika-y-su-kilombo",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "06:00",
+          "show_id": "esc-ter-ib-rico",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "09:00",
+          "show_id": "radio-rosko",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "12:00",
+          "show_id": "entre-bestias",
+          "live": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "show_id": "miau",
+          "live": false
+        },
+        {
+          "start": "13:00",
+          "end": "15:00",
+          "show_id": "musica",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "17:00",
+          "show_id": "niemandsland",
+          "live": false
+        },
+        {
+          "start": "17:30",
+          "end": "19:30",
+          "show_id": "sobrevivir-al-descalabro",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "skarlata-ojara",
+          "live": true
+        },
+        {
+          "start": "21:30",
+          "end": "23:00",
+          "show_id": "maximum-clatellot",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "friday",
+      "label": "viernes",
+      "programs": [
+        {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "el-acratador",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:30",
+          "show_id": "miau",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "06:30",
+          "show_id": "la-disidencia",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "11:00",
+          "show_id": "especiales-contrabanda-fm",
+          "live": false
+        },
+        {
+          "start": "11:30",
+          "end": "12:30",
+          "show_id": "el-p-jaro-observador",
+          "live": false
+        },
+        {
+          "start": "13:00",
+          "end": "14:30",
+          "show_id": "distrito-apache",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "17:00",
+          "show_id": "de-ra-z",
+          "live": false
+        },
+        {
+          "start": "17:30",
+          "end": "18:30",
+          "show_id": "zibaldone",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "sons-da-lusofonia",
+          "live": true
+        },
+        {
+          "start": "20:30",
+          "end": "22:00",
+          "show_id": "lenguaje-abierto",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "saturday",
+      "label": "sábado",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "distrito-apache",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "skandalo-en-las-ondas",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:30",
+          "show_id": "shit",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "06:30",
+          "show_id": "tofuria",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "show_id": "el-canto-de-la-tripulaci-n",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "13:00",
+          "show_id": "nikosia",
+          "live": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:30",
+          "show_id": "flamenco-d-aqu-i-d-all",
+          "live": true
+        },
+        {
+          "start": "15:30",
+          "end": "17:00",
+          "show_id": "frecuencia-autista",
+          "live": true
+        },
+        {
+          "start": "17:30",
+          "end": "19:00",
+          "show_id": "el-aleteo-des-equilibrado",
+          "live": true
+        },
+        {
+          "start": "19:30",
+          "end": "20:30",
+          "show_id": "mika-y-su-kilombo",
+          "live": true
+        },
+        {
+          "start": "21:00",
+          "end": "22:30",
+          "show_id": "radio-condenado",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "hardcore-radikal",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "sunday",
+      "label": "domingo",
+      "programs": [
+        {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "deskarrilats",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "ovejas-negrax",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "05:00",
+          "show_id": "radio-rosko",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "07:00",
+          "show_id": "niemandsland",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "08:30",
+          "show_id": "el-p-jaro-observador",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "11:30",
+          "show_id": "sin-audiencia",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "show_id": "skarlata-ojara",
+          "live": false
+        },
+        {
+          "start": "13:30",
+          "end": "15:00",
+          "show_id": "maximum-clatellot",
+          "live": false
+        },
+        {
+          "start": "16:00",
+          "end": "17:30",
+          "show_id": "humanoides-asociados",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "20:00",
+          "show_id": "les-vallkyries",
+          "live": false
+        },
+        {
+          "start": "20:30",
+          "end": "21:30",
+          "show_id": "colaboraci-n-ciudadana",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:30",
+          "show_id": "la-linterna-de-di-genes",
+          "live": false
+        }
+      ]
+    }
+  ]
+}

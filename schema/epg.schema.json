@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EPG Feed",
+  "type": "object",
+  "required": ["channel_id", "channel_name", "timezone", "language", "programs"],
+  "properties": {
+    "channel_id": {"type": "string"},
+    "channel_name": {"type": "string"},
+    "timezone": {"type": "string", "description": "IANA timezone (e.g., Europe/Paris) or UTC offset"},
+    "language": {"type": "string", "description": "ISO 639-1 code, e.g., en"},
+    "logo": {"type": "string", "format": "uri"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "start", "end"],
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "description": {"type": "string"},
+          "start": {"type": "string", "format": "date-time"},
+          "end": {"type": "string", "format": "date-time"},
+          "categories": {"type": "array", "items": {"type": "string"}},
+          "image": {"type": "string", "format": "uri"},
+          "episode": {"type": "string"}
+        }
+      }
+    }
+  }
+}
